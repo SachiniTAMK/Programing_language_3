@@ -1,0 +1,5 @@
+# IntelliJ build output and personal settings
+out/
+*.class
+.idea/workspace.xml
+.idea/shelf/
